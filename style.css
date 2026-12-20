@@ -276,7 +276,7 @@ summary { cursor: pointer; }
   height: auto;
 }
 
-.case-info { padding: 1.25rem;}
+.case-info { padding: 1.25rem 1.5rem 1.5rem 8rem;}
 .case-info h2 { font-size: 1.15rem; margin-bottom: .8rem; }
 .case-details { margin: 0; font-size: .88rem; overflow-wrap: anywhere; }
 .case-details > div + div { margin-top: .65rem; }
@@ -374,10 +374,21 @@ summary { cursor: pointer; }
   .header-inner { padding-block: 1.2rem; }
 }
 @media (max-width: 400px) {
-  .program-grid { grid-template-columns: 1fr; }
-  .program-list { columns: 1; }
-  .case-card { grid-template-columns: minmax(5rem, 33%) minmax(0, 1fr); }
-  .case-info { padding: .75rem; }
+  .program-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .program-list {
+    columns: 1;
+  }
+
+  .case-photo {
+    padding: 0.75rem;
+  }
+
+  .case-info {
+    padding: 0.75rem;
+  }
 }
 
 
