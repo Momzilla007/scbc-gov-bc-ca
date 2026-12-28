@@ -14,7 +14,7 @@
   --space: clamp(1rem, 3vw, 2.5rem);
   --radius: .5rem;
   --font: Arial, Helvetica, sans-serif;
-  --case-image-width: 320px;
+  --case-image-width: 400px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
