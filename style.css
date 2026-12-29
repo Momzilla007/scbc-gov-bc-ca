@@ -261,7 +261,7 @@ summary { cursor: pointer; }
 }
 .case-card {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   min-width: 0;
   max-width: 100%;
   background: var(--color-surface);
