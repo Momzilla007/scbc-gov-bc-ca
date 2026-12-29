@@ -379,7 +379,7 @@ summary { cursor: pointer; }
 }
 @media (max-width: 680px) {
   .site-layout { display: block; }
-  .sidebar { border-right: 0; border-bottom: 1px solid var(--color-border); padding: 1.25rem var(--space); }
+  .sidebar { overflow-wrap: anywhere; border-right: 0; border-bottom: 1px solid var(--color-border); padding: 1.25rem var(--space); box-shadow: 0 8px 16px -8px rgba(0, 0, 0, 0.25); }
   .nav-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .2rem 1rem; }
   .nav-list > li { margin: .25rem 0; }
   .nav-list > li:nth-child(3) { grid-column: 1 / -1; }
@@ -387,6 +387,7 @@ summary { cursor: pointer; }
   .program-list > li { break-inside: avoid; }
   .main-content { padding-block: 1.5rem; }
   .header-inner { padding-block: 1.2rem; }
+  .case-info { padding: 1rem;}
 }
 @media (max-width: 400px) {
   .program-grid {
