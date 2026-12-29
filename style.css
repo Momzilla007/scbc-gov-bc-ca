@@ -14,7 +14,10 @@
   --space: clamp(1rem, 3vw, 2.5rem);
   --radius: .5rem;
   --font: Arial, Helvetica, sans-serif;
+  /* Missing Persons card settings */
   --case-image-width: 400px;
+  --case-heading-size: 1.5rem;
+  --case-details-size: 1rem;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -281,8 +284,8 @@ summary { cursor: pointer; }
 }
 
 .case-info { padding: 1.25rem 1.5rem 1.5rem 8rem; border-top: 0.5rem solid var(--color-accent);}
-.case-info h2 { font-size: 2rem; color: var(--color-alert); margin-bottom: .8rem; }
-.case-details { margin: 0; font-size: 1.25rem; overflow-wrap: anywhere; }
+.case-info h2 { font-size: var(--case-heading-size); color: var(--color-alert); margin-bottom: .8rem; }
+.case-details { margin: 0; font-size: var(--case-details-size); overflow-wrap: anywhere; }
 .case-details > div + div { margin-top: 1rem; }
 .case-details dt { font-weight: 700; line-height: 1.35; }
 .case-details dd { margin: .15rem 0 0; color: var(--color-muted); line-height: 1.4; }
