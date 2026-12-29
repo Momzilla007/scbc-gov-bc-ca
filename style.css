@@ -287,9 +287,10 @@ summary { cursor: pointer; }
 }
 
 .case-info {
+  flex: 1 1 0;
   min-width: 0;
-  padding: 1.25rem 1.5rem 1.5rem clamp(1rem, 10vw, 8rem);
-  border-top: 0.5rem solid var(--color-accent);
+  padding: 1.25rem 1.5rem;
+  border-left: 0.5rem solid var(--color-accent);
   overflow-wrap: anywhere;
 }
 
