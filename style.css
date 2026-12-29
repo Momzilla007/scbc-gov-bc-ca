@@ -17,7 +17,7 @@
   /* Missing Persons card settings */
   --case-image-width: 320px;
   --case-heading-size: 1.5rem;
-  --case-details-size: 1rem;
+  --case-details-size: 1.25rem;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
