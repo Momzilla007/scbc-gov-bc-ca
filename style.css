@@ -15,7 +15,7 @@
   --radius: .5rem;
   --font: Arial, Helvetica, sans-serif;
   /* Missing Persons card settings */
-  --case-image-width: 400px;
+  --case-image-width: 320px;
   --case-heading-size: 1.5rem;
   --case-details-size: 1rem;
 }
