@@ -270,11 +270,12 @@ summary { cursor: pointer; }
   overflow: hidden;
 }
 .case-photo {
+  flex: 0 0 min(45%, calc(var(--case-image-width) + 2rem));
+  min-width: 0;
   background-color: var(--color-sidebar);
-  width: 100%;
   padding: 1rem;
-  border: none;
 }
+
 .case-photo img {
   display: block;
   margin: 0 auto;
