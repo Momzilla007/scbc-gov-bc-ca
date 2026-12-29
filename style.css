@@ -294,6 +294,11 @@ summary { cursor: pointer; }
   overflow-wrap: anywhere;
 }
 
+.case-button {
+  align-self: flex-start;
+  margin-top: 1.25rem;
+}
+
 .case-info h2 { font-size: var(--case-heading-size); color: var(--color-alert); margin-bottom: .8rem; }
 .case-details { margin: 0; font-size: var(--case-details-size); overflow-wrap: anywhere; }
 .case-details > div + div { margin-top: 1rem; }
